@@ -184,8 +184,6 @@ Release 构建需要配置对应的签名信息。
 MusicConverter 主要用于管理和处理用户自己拥有并有权处理的本地音频文件。应用不会绕过 Android 系统的存储沙箱限制。
 
 ## 社区交流
-hook版可在网盘下载
-[蓝奏云]( https://ssssvip.lanzoue.com/b0xxjc13c)密码：6666或者前往tg频道获取
 加入 Telegram 群聊：[MusicConverter_YJ_Lazy](https://t.me/MusicConverter_YJ_Lazy)
 
 
